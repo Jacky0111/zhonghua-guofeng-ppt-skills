@@ -1,0 +1,5 @@
+interface:
+  display_name: "祭红釉 PPT 设计"
+  short_description: "以深红釉层质感设计内容自适应幻灯片"
+  brand_color: "#761E24"
+  default_prompt: "使用 $jihong-glaze 按内容设计祭红釉风格幻灯片，呈现深红、暗红、暖白与温润釉层质感。标题用加粗宋体，其他文字用黑体。"

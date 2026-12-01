@@ -9,6 +9,7 @@
 - [ ] 无密钥、个人路径、私人邮箱与冗余文件。
 
 ## 功能
+- [ ] 每个 `SKILL.md` 与 `default_prompt` 含默认字体要求；抽查生成页面的实际字形。
 - [ ] 每个 `SKILL.md` 含多语言生成一节，并与 `DESIGN-PRINCIPLES.md` 一致。
 - [ ] 抽测至少一种中文、一种拉丁字母语言、一种从右到左语言及一种混排内容的实际生成。
 - [ ] 运行 `python3 tooling/package_doubao.py` 且全部风格 Skill 通过；抽查缩小后图片的小字清晰度。

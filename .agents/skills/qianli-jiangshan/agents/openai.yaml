@@ -1,0 +1,5 @@
+interface:
+  display_name: "千里江山 PPT 设计"
+  short_description: "以青绿矿色、绢本肌理和长卷意境设计内容自适应幻灯片"
+  brand_color: "#2F746C"
+  default_prompt: "使用 $qianli-jiangshan 按内容设计具有北宋青绿山水意境的演示文稿。标题用加粗宋体，其他文字用黑体。"

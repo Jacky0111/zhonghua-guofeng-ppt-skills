@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.png" alt="中华国风PPT设计技能库：统一设计语言，不固定页面模板。陶瓷、建筑、石窟艺术，13 种风格" width="100%">
+  <img src="assets/banner.png" alt="中华国风PPT设计技能库：统一设计语言，不固定页面模板。陶瓷、建筑、石窟与山水艺术，15 种风格" width="100%">
 </p>
 
 <p align="center"><b>语言：</b>简体中文 | <a href="https://github.com/Jacky0111/chinese-aesthetic-ppt-skill-set">English</a></p>
 
 <p align="center">
-  <a href="#风格一览"><img src="https://img.shields.io/badge/先看风格一览-13_种国风设计-8C2A22?style=for-the-badge&labelColor=F3EEE6" alt="先看风格一览：13 种国风设计"></a>
+  <a href="#风格一览"><img src="https://img.shields.io/badge/先看风格一览-15_种国风设计-8C2A22?style=for-the-badge&labelColor=F3EEE6" alt="先看风格一览：15 种国风设计"></a>
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
   <a href="https://github.com/Jacky0111/zhonghua-guofeng-ppt-skills/stargazers"><img src="https://img.shields.io/github/stars/Jacky0111/zhonghua-guofeng-ppt-skills?style=for-the-badge&color=8C2A22" alt="GitHub Stars"></a>
 </p>
 
-<p align="center">作者：Jacky0111 · 版本 <code>0.2.2</code>（<a href="CHANGELOG.md">更新记录</a>）</p>
+<p align="center">作者：Jacky0111 · 版本 <code>0.3.0</code>（<a href="CHANGELOG.md">更新记录</a>）</p>
 
-从中国陶瓷、古典建筑与石窟艺术中提炼色彩、材质、纹理、光泽与空间秩序，转译为内容驱动的现代演示设计。本库包含 13 个风格 Skill 与 1 个新风格导入工作流。
+从中国陶瓷、古典建筑、石窟与传统绘画中提炼色彩、材质、纹理、光泽与空间秩序，转译为内容驱动的现代演示设计。本库包含 15 个风格 Skill 与 1 个新风格导入工作流。
 
 ## 风格一览
 
@@ -46,23 +46,29 @@
 <tr>
 <td width="33%" align="center"><a href=".agents/skills/minnan-red-brick/SKILL.md"><img src=".agents/skills/minnan-red-brick/assets/examples/01-cover.png" alt="闽南红砖" width="100%"></a><br><b>闽南红砖</b><br><code>minnan-red-brick</code></td>
 </tr>
+<tr>
+<td width="33%" align="center"><a href=".agents/skills/jihong-glaze/SKILL.md"><img src=".agents/skills/jihong-glaze/assets/examples/01-cover.png" alt="祭红釉" width="100%"></a><br><b>祭红釉</b><br><code>jihong-glaze</code></td>
+<td width="33%" align="center"><a href=".agents/skills/qianli-jiangshan/SKILL.md"><img src=".agents/skills/qianli-jiangshan/assets/examples/01-cover.png" alt="千里江山" width="100%"></a><br><b>千里江山</b><br><code>qianli-jiangshan</code></td>
+</tr>
 </table>
 
 | 稳定 ID | 风格 | 分类 | 版本 |
 |---|---|---|---|
-| `ruyao-blue-slide-design` | 汝窑天青 | 陶瓷 / 汝窑 | `2.7.1` |
-| `guan-ice-crackle` | 官窑冰裂 | 陶瓷 / 官窑 | `0.2.2` |
-| `junyao-kiln-transformation` | 钧窑窑变 | 陶瓷 / 钧窑 | `0.2.2` |
-| `jianzhan-yaobian` | 建盏曜变 | 陶瓷 / 建窑 | `2.1.1` |
-| `qianlong-enamel` | 乾隆珐琅彩 | 陶瓷 / 乾隆珐琅彩 | `0.2.1` |
-| `ming-forbidden-city` | 明代故宫 | 建筑 / 宫殿 / 明代 | `2.5.1` |
-| `tiantan-qinian` | 天坛祈年 | 建筑 / 礼制 / 天坛 | `2.1.1` |
-| `palace-caisson` | 宫廷藻井 | 建筑 / 宫殿 / 藻井 | `0.2.2` |
-| `tang-timber-architecture` | 唐代木构 | 建筑 / 木构 / 唐代 | `2.2.1` |
-| `song-dougong` | 宋式斗拱 | 建筑 / 木构 / 宋代 | `0.2.2` |
-| `huizhou-architecture` | 徽派建筑 | 建筑 / 地域 / 徽州 | `0.2.2` |
-| `dunhuang-caves` | 敦煌石窟 | 美术 / 壁画 / 敦煌 | `0.2.2` |
-| `minnan-red-brick` | 闽南红砖 | 建筑 / 地域 / 闽南 | `0.2.2` |
+| `ruyao-blue-slide-design` | 汝窑天青 | 陶瓷 / 汝窑 | `2.8.0` |
+| `guan-ice-crackle` | 官窑冰裂 | 陶瓷 / 官窑 | `0.3.0` |
+| `junyao-kiln-transformation` | 钧窑窑变 | 陶瓷 / 钧窑 | `0.3.0` |
+| `jianzhan-yaobian` | 建盏曜变 | 陶瓷 / 建窑 | `2.2.0` |
+| `qianlong-enamel` | 乾隆珐琅彩 | 陶瓷 / 乾隆珐琅彩 | `0.3.0` |
+| `ming-forbidden-city` | 明代故宫 | 建筑 / 宫殿 / 明代 | `2.6.0` |
+| `tiantan-qinian` | 天坛祈年 | 建筑 / 礼制 / 天坛 | `2.2.0` |
+| `palace-caisson` | 宫廷藻井 | 建筑 / 宫殿 / 藻井 | `0.3.0` |
+| `tang-timber-architecture` | 唐代木构 | 建筑 / 木构 / 唐代 | `2.3.0` |
+| `song-dougong` | 宋式斗拱 | 建筑 / 木构 / 宋代 | `0.3.0` |
+| `huizhou-architecture` | 徽派建筑 | 建筑 / 地域 / 徽州 | `0.3.0` |
+| `dunhuang-caves` | 敦煌石窟 | 美术 / 壁画 / 敦煌 | `0.3.0` |
+| `minnan-red-brick` | 闽南红砖 | 建筑 / 地域 / 闽南 | `0.3.0` |
+| `jihong-glaze` | 祭红釉 | 陶瓷 / 祭红釉 | `0.1.0` |
+| `qianli-jiangshan` | 千里江山 | 美术 / 山水画 / 北宋 | `0.1.0` |
 
 工作流：`chinese-style-skill-workflow`（调查、设计方案、五页预览、人工审核、双语实施）。
 
@@ -101,7 +107,7 @@ Claude Code 等工具使用自己的目录，用 `--platform` 选择；加 `--pr
 python3 tooling/package_doubao.py ruyao-blue-slide-design
 ```
 
-不带参数则打包全部 13 个风格 Skill，输出到 `dist/doubao/`（不打包工作流 Skill）。脚本只在包内把图片缩到宽 1280、补充展示信息并检查体积限制，源文件不变。豆包开发规范要求技能名全平台唯一，而中英文版 ID 相同，建议只上传中文版。上传结果尚未实测。
+不带参数则打包全部 15 个风格 Skill，输出到 `dist/doubao/`（不打包工作流 Skill）。脚本只在包内把图片缩到宽 1280、补充展示信息并检查体积限制，源文件不变。豆包开发规范要求技能名全平台唯一，而中英文版 ID 相同，建议只上传中文版。上传结果尚未实测。
 
 ## 平台兼容性
 
@@ -120,6 +126,10 @@ python3 tooling/package_doubao.py ruyao-blue-slide-design
 | DeepSeek（官方指南将其作为其他工具的模型提供方） | 未核实 | 未核实 | 未核实 | 未核实 |
 
 Skill 提供设计指导；图像生成与 PPT 文件制作能力取决于所用工具。
+
+## 默认字体
+
+全部 Skill 默认标题使用**加粗宋体**，正文及其他文字使用**黑体**（字重按层级灵活调整）；仅在你明确指定时换用其他字体。本库不附带字体文件，实际字形取决于所用工具；现有示例图制作早于此规范，部分字形与之不一致。完整规则见 [全局设计规范](DESIGN-PRINCIPLES.md)。
 
 ## 多语言生成
 

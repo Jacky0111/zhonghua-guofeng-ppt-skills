@@ -21,6 +21,10 @@
 
 资源使用相对路径，不依赖个人目录。索引要列明用途、出处/生成方式、审核和授权状态。示例图用于提炼视觉语言，不能固化成模板。工作流 Skill 应复用上述风格流程，并保留人工审核停点。
 
+## 默认字体
+
+每个 `SKILL.md` 在“多语言生成”之前保留与标准文本一致的“默认字体”一节（标题加粗宋体，其他文字黑体），`default_prompt` 同样写明。修改时同步全部 Skill、`DESIGN-PRINCIPLES.md` 与工作流的 `references/typography-section.*.md`；由 `tooling/validate.py` 核对。
+
 ## 多语言生成
 
 每个 `SKILL.md` 必须保留与现有 Skill 一致的“多语言生成”一节；仓库语言不得成为输出语言限制。修改该节时同步全部 Skill 与 `DESIGN-PRINCIPLES.md`。

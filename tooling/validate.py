@@ -14,6 +14,8 @@ FORBIDDEN_PATHS = ("/Users/", "/home/")
 PACKAGE_ROOTS = ("styles", "workflows")
 SKILLS_DIR = ".agents/skills"
 LANGUAGE_HEADINGS = {"zh-CN": "## 多语言生成", "en": "## Multilingual output"}
+TYPOGRAPHY_HEADINGS = {"zh-CN": "## 默认字体", "en": "## Default typography"}
+PROMPT_FONT_TERMS = {"zh-CN": ("加粗宋体", "黑体"), "en": ("bold Song-style", "Hei-style")}
 UNRELEASED = ("未发布", "Unreleased")
 REQUIRED_FILES = (".gitignore", "CHANGELOG.md", "CONTRIBUTING.md", "DESIGN-PRINCIPLES.md", "KNOWN-ISSUES.md",
                   "LICENSE", "LICENSE-CONTENT.md", "NOTICE.md", "README.md", "RELEASE-CHECKLIST.md", "VERSION",
@@ -101,15 +103,18 @@ def validate_style_entries(repo: Path) -> list[str]:
     return errors
 
 
-def validate_language_sections(repo: Path, skill_ids: set[str]) -> list[str]:
-    """Every skill must end with the same canonical multilingual section."""
+def validate_standard_sections(repo: Path, skill_ids: set[str]) -> list[str]:
+    """Every skill ends with the canonical typography and multilingual sections, and its prompt names the typefaces."""
     references = repo / SKILLS_DIR / "chinese-style-skill-workflow/references"
     canonical = {}
     for locale in LANGUAGE_HEADINGS:
-        path = references / f"multilingual-section.{locale}.md"
-        if not path.is_file():
-            return [f"{repo.name} 缺少 missing {path.name}"]
-        canonical[locale] = path.read_text(encoding="utf-8").strip()
+        sections = []
+        for prefix in ("typography-section", "multilingual-section"):
+            path = references / f"{prefix}.{locale}.md"
+            if not path.is_file():
+                return [f"{repo.name} 缺少 missing {path.name}"]
+            sections.append(path.read_text(encoding="utf-8").strip())
+        canonical[locale] = sections
     locale = repo.name if repo.name in canonical else None
     errors: list[str] = []
     for skill_id in sorted(skill_ids):
@@ -119,9 +124,21 @@ def validate_language_sections(repo: Path, skill_ids: set[str]) -> list[str]:
         content = skill.read_text(encoding="utf-8")
         if locale is None:
             locale = next((k for k, h in LANGUAGE_HEADINGS.items() if f"\n{h}\n" in content), None)
-        start = content.find(f"\n{LANGUAGE_HEADINGS[locale]}\n") if locale else -1
-        if start < 0 or content[start:].strip() != canonical[locale]:
+        if locale is None:
+            errors.append(f"{repo.name}/{skill_id} 多语言章节缺失 multilingual section missing")
+            continue
+        typography, multilingual = canonical[locale]
+        start = content.find(f"\n{LANGUAGE_HEADINGS[locale]}\n")
+        if start < 0 or content[start:].strip() != multilingual:
             errors.append(f"{repo.name}/{skill_id} 多语言章节缺失或与标准文本不一致 multilingual section missing or altered")
+        font_start = content.find(f"\n{TYPOGRAPHY_HEADINGS[locale]}\n")
+        if font_start < 0 or content[font_start:start].strip() != typography:
+            errors.append(f"{repo.name}/{skill_id} 默认字体章节缺失或与标准文本不一致 typography section missing or altered")
+        metadata = repo / SKILLS_DIR / skill_id / "agents/openai.yaml"
+        if metadata.is_file():
+            prompt = re.search(r"(?m)^\s*default_prompt:.*$", metadata.read_text(encoding="utf-8"))
+            if not prompt or not all(term in prompt.group(0) for term in PROMPT_FONT_TERMS[locale]):
+                errors.append(f"{repo.name}/{skill_id} default_prompt 未写明默认字体 lacks the default typography")
     return errors
 
 
@@ -183,7 +200,7 @@ def validate_repo(repo: Path) -> tuple[list[str], dict[str, set[str]]]:
     errors.extend(validate_root_documents(repo))
     errors.extend(validate_versions(repo))
     errors.extend(validate_style_entries(repo))
-    errors.extend(validate_language_sections(repo, listed))
+    errors.extend(validate_standard_sections(repo, listed))
     return errors, ids_by_kind
 
 

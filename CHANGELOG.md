@@ -2,6 +2,20 @@
 
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。0.x 阶段的接口仍可能变化。中英文仓库版本一致。
 
+## [0.3.0] - 2026-12-01
+
+### 新增
+
+- 新增「祭红釉」`jihong-glaze`：五张已审核示例图，附釉色、材质和史实边界说明。
+- 新增「千里江山」`qianli-jiangshan`：中英文 Skill、五张已审核的现代设计示例、资源索引与史料边界说明。
+- 全部 16 个 Skill 增加“默认字体”标准章节：标题加粗宋体，正文及其他文字黑体、字重按层级调整；同步 `default_prompt`、`DESIGN-PRINCIPLES.md`、README、贡献指南与发布清单，并由校验脚本核对。
+
+### 变更
+
+- 移除各风格中与默认字体冲突的字体表述（包括汝窑原“正文宋体”要求）；多语言章节改为只规定其他文字的字体替代。
+- README 与横幅更新为 15 种风格。
+- Skill 版本：`ruyao-blue-slide-design` `2.8.0`、`jianzhan-yaobian` `2.2.0`、`ming-forbidden-city` `2.6.0`、`tiantan-qinian` `2.2.0`、`tang-timber-architecture` `2.3.0`；`jihong-glaze` 与 `qianli-jiangshan` 首发 `0.1.0`；其余 Skill 与导入工作流 `0.3.0`。
+
 ## [0.2.2] - 2026-11-26
 
 ### 修正
