@@ -45,8 +45,6 @@
 </tr>
 <tr>
 <td width="33%" align="center"><a href=".agents/skills/minnan-red-brick/SKILL.md"><img src=".agents/skills/minnan-red-brick/assets/examples/01-cover.png" alt="闽南红砖" width="100%"></a><br><b>闽南红砖</b><br><code>minnan-red-brick</code></td>
-</tr>
-<tr>
 <td width="33%" align="center"><a href=".agents/skills/jihong-glaze/SKILL.md"><img src=".agents/skills/jihong-glaze/assets/examples/01-cover.png" alt="祭红釉" width="100%"></a><br><b>祭红釉</b><br><code>jihong-glaze</code></td>
 <td width="33%" align="center"><a href=".agents/skills/qianli-jiangshan/SKILL.md"><img src=".agents/skills/qianli-jiangshan/assets/examples/01-cover.png" alt="千里江山" width="100%"></a><br><b>千里江山</b><br><code>qianli-jiangshan</code></td>
 </tr>
